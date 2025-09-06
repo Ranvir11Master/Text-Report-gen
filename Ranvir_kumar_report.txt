@@ -1,0 +1,9 @@
+student report for Ranvir kumar
+------------------------------
+Math: 99
+Physic: 97
+Chemistry: 80
+English: 88
+------------------------------
+Total: 364
+Average: 91.00
